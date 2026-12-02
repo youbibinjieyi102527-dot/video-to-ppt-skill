@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime / generated artifacts
+selftest_out/
+video_cache/
+output/
+*.pptx
+~$*.pptx
+.~*.pptx
+*.zip
